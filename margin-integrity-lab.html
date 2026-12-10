@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Margin Integrity Lab | Simple Business Strategies LLC</title>
+<meta name="description" content="A free, five-minute self-service diagnostic: score your margin controls, trace where money slips, estimate the leak and download a one-page brief. No data needed.">
+<meta property="og:title" content="The Margin Integrity Lab | Simple Business Strategies LLC">
+<meta property="og:description" content="Score your margin controls in five minutes. No data needed. Restaurants, auto repair, insurance agencies, landscaping, HVAC and home builders.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://sanelys123.github.io/simplebusinessstrategies/margin-integrity-lab.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE professional and reassuring: a careful small firm handling confidential numbers
+   IDEA a secure-room floor plan: your records stay inside a walled environment, only approved summaries pass out
+   PICTURE large diagram on a cobalt field: client environment behind a locked boundary, one path out to a dashboard
+   COLOUR less is more: white ground, cobalt #2347d6 leads in a few full-width fields, pale blue tint for alternating bands, tangerine #ff7a45 marks only what matters; night #0f1428
+   TYPE Open Sans 600 display + Open Sans text
+   LAYOUT laptop: title and call to action across the top, diagram full width beneath, facts strip; phone: title, diagram stacked vertically, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1428);--ink:light-dark(#10152b,#eef1fb);--mute:light-dark(#4f5672,#a7afcb);--plane:light-dark(#e8edfd,#18203d);--plane2:light-dark(#f4f6fe,#141a33);--rule:light-dark(#d3daf2,#2a3355);--blue:light-dark(#2347d6,#4f6ff0);--yel:#ff7a45;--yelink:#10152b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 "Open Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+h1,h2,h3{font-weight:600;letter-spacing:-.02em;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,52px)}
+h2{font-size:clamp(28px,3.4vw,40px)}
+h3{font-size:19px;letter-spacing:-.01em}
+p{margin:0 0 1em}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(36px,5vw,80px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.muted{color:var(--mute)}
+nav{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--rule);padding:12px max(5vw,16px)}
+nav .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px}
+.brand{font-weight:600;font-size:clamp(20px,2.2vw,24px);letter-spacing:-.01em;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;line-height:1.2}
+.mark{width:24px;height:24px;flex:none}
+.links{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:15px}
+.links a{text-decoration:none;color:var(--mute);padding:6px 0}
+.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border-radius:6px;font:inherit;font-weight:600;font-size:15.5px;text-decoration:none;cursor:pointer;border:1.5px solid var(--blue);background:var(--blue);color:#fff}
+.btn.ghost{background:transparent;color:var(--blue)}
+.btn:hover{opacity:.85}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px 56px;align-items:end;padding-bottom:28px}
+.kicker{font-size:17px;font-weight:500;margin:0 0 12px}
+.hero p.lead{color:var(--mute);font-size:18px;max-width:34em;margin:0}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px;align-items:center}
+.phone{font-weight:600;white-space:nowrap}
+.fig{position:relative;min-height:clamp(380px,40vw,470px);background:var(--blue);--ink:#ffffff;--mute:#d6defc;--plane:rgba(255,255,255,.1);--rule:rgba(8,20,80,.35);--bg:#1a36a8}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+svg text{font:13.5px "Open Sans",sans-serif;fill:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(13em,1fr));border-bottom:1px solid var(--rule)}
+.facts div{padding:18px max(2vw,12px) 18px 0;border-right:1px solid var(--rule)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-weight:500;font-size:19px}
+.facts span{color:var(--mute);font-size:15px}
+.head{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:16px 48px;align-items:end;margin-bottom:36px}
+.head p{color:var(--mute);margin:0}
+.grey{background:var(--plane)}
+.blue{background:var(--blue);color:#fff}
+.blue .muted,.blue .head p{color:#dbe2fd}
+.grey .head p,.grey .muted,.grey .opt p{color:light-dark(#3e4566,#b6bdd8)}
+.qs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border:1px solid var(--rule);list-style:none;margin:0;padding:0}
+.qs li{background:var(--bg);padding:22px 22px 24px;font-size:17.5px;font-weight:500;line-height:1.35}
+.qs li span{display:block;color:var(--blue);font-weight:600;font-weight:400;font-size:15px;margin-bottom:8px}
+.dl{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.dl article{border-top:2px solid var(--blue);padding-top:14px}
+.dl article:first-child{border-top-color:var(--yel);border-top-width:6px;padding-top:10px}
+.dl p{margin:8px 0 0;font-size:15.5px;color:var(--mute)}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.opt{background:var(--bg);border:1px solid var(--rule);border-radius:8px;color:var(--ink);padding:24px;display:flex;flex-direction:column;gap:10px}
+.opt svg{width:100%;height:96px;display:block;margin-bottom:6px}
+.opt .tag{font-size:15px;font-weight:600;color:var(--blue)}
+.opt p{margin:0;font-size:15.5px}
+.princ{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin:0}
+.princ div{display:grid;grid-template-columns:11em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--rule)}
+.princ dt{font-weight:600}
+.princ dd{margin:0;color:var(--mute)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px 64px;align-items:start}
+.nolist{columns:2;column-gap:32px;padding-left:20px;margin:0 0 16px}
+.nolist li{margin:0 0 6px;break-inside:avoid}
+.box{border:1px solid var(--rule);border-radius:10px;padding:24px;background:var(--bg)}
+.steps{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 32px;counter-reset:s}
+.steps li{position:relative;padding-left:52px;counter-increment:s}
+.steps li:before{content:counter(s);position:absolute;left:0;top:-4px;width:36px;height:36px;border-radius:50%;border:2px solid var(--blue);color:var(--blue);display:grid;place-items:center;font-weight:600;background:var(--bg)}
+.steps li:last-child:before{background:var(--yel);color:var(--yelink);border-color:var(--yelink)}
+.steps p{margin:6px 0 0;font-size:15.5px}
+.pilot{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);border:1px solid var(--rule);border-radius:10px;overflow:hidden;background:var(--bg)}
+.pilot>div{padding:clamp(22px,3vw,36px)}
+.pilot .price{background:var(--blue);color:#fff;display:flex;flex-direction:column;justify-content:center;gap:6px}
+.pilot .price b{font-size:clamp(48px,7vw,72px);font-weight:500;line-height:1;letter-spacing:-.03em}
+.pilot ul{margin:12px 0 0;padding-left:20px;columns:2;column-gap:28px}
+.pilot li{margin-bottom:6px;break-inside:avoid}
+.pilot .price .btn{background:var(--yel);color:var(--yelink);border-color:var(--yel);align-self:flex-start;margin-top:12px}
+.li{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--blue);text-decoration:none;min-height:44px}
+.li:before{content:"in";display:inline-grid;place-items:center;width:24px;height:24px;border-radius:4px;background:var(--blue);color:#fff;font-size:14px;font-weight:700}
+.li:hover{text-decoration:underline}
+.person{display:flex;align-items:center;gap:20px;margin-bottom:16px}
+.person img{width:139px;height:174px;object-fit:cover;border-radius:10px;flex:none;box-shadow:0 0 0 4px var(--plane)}
+.person h3{font-size:22px}
+@media(max-width:400px){.person img{width:104px;height:130px}}
+.book{background:var(--bg);border:1px solid var(--rule);border-left:6px solid var(--yel);border-radius:10px;padding:22px;margin-top:24px}
+.book h3{margin-bottom:6px}
+.book p{color:var(--mute);margin:0 0 14px;font-size:15.5px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:16px 0 0;padding:0}
+.creds li{border:1px solid var(--rule);border-radius:40px;padding:6px 14px;font-size:15px;white-space:nowrap}
+.small{font-size:15px;color:var(--mute)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:15px;font-weight:500}
+label.full{grid-column:1/-1}
+input,textarea,select{font:inherit;font-size:16px;font-weight:400;padding:11px 12px;border:1.5px solid var(--rule);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:120px;resize:vertical}
+.err{color:light-dark(#b3261e,#ff8a80);font-size:14px;min-height:1.2em;grid-column:1/-1;margin:0}
+.done{display:none;grid-column:1/-1;border:1.5px solid var(--blue);border-radius:8px;padding:18px;background:var(--plane2)}
+.done.show{display:block}
+.done pre{white-space:pre-wrap;font:14px/1.5 "Open Sans",sans-serif;background:var(--bg);padding:12px;border:1px solid var(--rule);max-height:200px;overflow:auto}
+.big{font-size:clamp(22px,2.6vw,28px);font-weight:500;margin:0;overflow-wrap:anywhere}
+footer{border-top:1px solid var(--rule);font-size:15px;color:var(--mute)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media(max-width:1000px){.dl{grid-template-columns:repeat(3,minmax(0,1fr))}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:820px){.qs,.opts{grid-template-columns:repeat(2,minmax(0,1fr))}.princ{grid-template-columns:minmax(0,1fr)}.pilot{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:700px){.hero,.head,.two{grid-template-columns:minmax(0,1fr)}.links{display:none}}
+@media(max-width:600px){.qs,.opts,.dl,.steps,form{grid-template-columns:minmax(0,1fr)}.nolist,.pilot ul{columns:1}.princ div{grid-template-columns:minmax(0,1fr);gap:4px}.facts div{border-right:0;border-bottom:1px solid var(--rule)}.facts div:last-child{border-bottom:0}}
+@keyframes flow{to{stroke-dashoffset:-24}}
+.flow{animation:flow 1.6s linear infinite}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.flow{animation:none}}
+
+
+
+.ptag{display:inline-block;background:var(--yel);color:var(--yelink);font-size:13px;font-weight:800;letter-spacing:.04em;border-radius:4px;padding:2px 9px;margin-bottom:14px}
+.btn.y{background:var(--yel);border-color:var(--yel);color:var(--yelink)}
+.btn.gw{background:transparent;border-color:#fff;color:#fff}
+.small{font-size:14px}
+.lhero{background:linear-gradient(160deg,#10152b 0%,#1a2a6c 55%,#2347d6 100%);color:#eef1fb}
+.lhero h1{color:#fff;font-size:clamp(36px,5vw,58px)}
+.lhero .lead{font-size:clamp(19px,2vw,23px);color:#fff;font-weight:600;margin:14px 0 10px;max-width:30em}
+.lhero .lead2{color:#c5cdf0;max-width:36em}
+.hgrid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:40px;align-items:center}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.chips{list-style:none;padding:0;margin:26px 0 0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.chips li{font-size:14px;color:#c5cdf0;border-top:2px solid rgba(255,255,255,.25);padding-top:8px}
+.chips b{display:block;color:#fff;font-size:15.5px}
+.preview{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:16px;padding:22px}
+.pvtop{display:flex;justify-content:space-between;gap:10px;font-size:14px;color:#c5cdf0}
+.pvtop b{color:#fff;font-weight:700;text-align:right}
+.pvring{display:flex;align-items:center;gap:18px;margin:14px 0}
+.pvring svg{width:104px;height:104px;flex:none}
+.pvring circle{transition:stroke-dasharray .8s ease}
+.pvring b{display:block;font-size:40px;color:#fff;line-height:1}
+.pvring span{color:#c5cdf0;font-size:14.5px}
+.preview dl{margin:0;display:grid;gap:10px}
+.preview dl div{border-top:1px solid rgba(255,255,255,.14);padding-top:8px}
+.preview dt{font-size:13px;color:#c5cdf0}
+.preview dd{margin:0;color:#fff;font-weight:600;font-size:15.5px}
+.inds{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.inds button{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--rule);border-radius:12px;padding:18px;background:var(--bg);display:flex;flex-direction:column;gap:6px;transition:border-color .15s,transform .15s}
+.inds button:hover{border-color:var(--blue);transform:translateY(-2px)}
+.inds button[aria-checked=true]{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent);background:var(--plane2)}
+.inds button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.inds b{font-size:18px}
+.inds span{font-size:14.5px;color:var(--mute)}
+.inds small{font-size:13px;color:var(--blue);font-weight:600}
+.stepper{list-style:none;padding:0;margin:0 0 18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.stepper button{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:flex;align-items:center;gap:10px;padding:12px 14px;border-radius:10px;background:var(--bg);border:1.5px solid var(--rule);font-weight:600;font-size:15px}
+.stepper button i{font-style:normal;display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:2px solid var(--blue);color:var(--blue);flex:none;font-size:14px}
+.stepper button[aria-selected=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
+.stepper button[aria-selected=true] i{background:#fff;border-color:#fff}
+.stepper button.done i{background:var(--blue);color:#fff}
+.stepper button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.panel{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:clamp(18px,2.6vw,30px)}
+.pgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:32px}
+.dq{list-style:none;counter-reset:q;padding:0;margin:14px 0 0;display:grid;gap:14px}
+.dq li{counter-increment:q;border-top:1px solid var(--rule);padding-top:12px}
+.dq p{margin:0 0 8px;font-weight:600}
+.dq p:before{content:counter(q)". ";color:var(--blue)}
+.seg{display:inline-flex;border:1.5px solid var(--rule);border-radius:8px;overflow:hidden;flex-wrap:wrap}
+.seg button{all:unset;cursor:pointer;padding:8px 16px;font-size:14.5px;font-weight:600;border-right:1px solid var(--rule)}
+.seg button:last-child{border-right:0}
+.seg button[aria-pressed=true][data-v="2"]{background:#0b8a5a;color:#fff}
+.seg button[aria-pressed=true][data-v="1"]{background:#e3a32f;color:#10152b}
+.seg button[aria-pressed=true][data-v="0"]{background:#c8452e;color:#fff}
+.seg button:focus-visible{outline:3px solid var(--yel);outline-offset:-3px}
+.scorecard{background:var(--plane2);border-radius:12px;padding:20px;display:flex;flex-direction:column;gap:10px;align-self:start;position:sticky;top:84px}
+.ring{position:relative;width:160px;height:160px;margin:0 auto}
+.ring svg{width:100%;height:100%}
+.ring circle{transition:stroke-dasharray .8s ease,stroke .3s}
+.ring div{position:absolute;inset:0;display:grid;place-content:center;text-align:center}
+.ring b{font-size:44px;line-height:1}
+.ring span{font-size:13px;color:var(--mute)}
+.rating{text-align:center;font-weight:700;font-size:17px;margin:0}
+.ctl{list-style:none;padding:0;margin:0;display:grid;gap:6px;font-size:14.5px}
+.ctl li{display:flex;justify-content:space-between;gap:10px;border-bottom:1px solid var(--rule);padding:6px 0}
+.ctl em{font-style:normal;font-weight:700}
+.trace{list-style:none;padding:0;margin:18px 0;display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:0;counter-reset:t}
+.trace li{position:relative}
+.trace li:not(:last-child):after{content:"";position:absolute;top:28px;right:-6px;width:12px;height:2px;background:var(--rule);z-index:0}
+.trace button{all:unset;box-sizing:border-box;cursor:pointer;position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:6px;width:calc(100% - 12px);margin:0 6px;padding:10px 4px;border-radius:10px;text-align:center;font-weight:600;font-size:14px}
+.trace button i{font-style:normal;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--plane);color:var(--blue);font-weight:800;border:2px solid var(--blue)}
+.trace button.risk i{background:var(--yel);border-color:var(--yel);color:var(--yelink);animation:pulse 1.8s ease-in-out infinite}
+.trace button.risk small{color:#c8452e;font-weight:700}
+.trace button small{font-size:12px;color:var(--mute);font-weight:500}
+.trace button[aria-pressed=true]{background:var(--plane2);box-shadow:inset 0 0 0 2px var(--blue)}
+.trace button:focus-visible{outline:3px solid var(--yel)}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(255,122,69,.55)}50%{box-shadow:0 0 0 8px rgba(255,122,69,0)}}
+.flagtxt{background:var(--yel);color:var(--yelink);border-radius:4px;padding:0 6px;font-weight:700}
+.tdetail{border:1px solid var(--rule);border-radius:12px;padding:18px;margin-bottom:18px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.tdetail h4{grid-column:1/-1;margin:0;font-size:19px}
+.tdetail div span{display:block;font-size:13px;color:var(--mute)}
+.tdetail div b{font-weight:600}
+.sim{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px 18px;margin-top:14px}
+.sim label{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.sim .in{display:flex;align-items:center;border:1.5px solid var(--rule);border-radius:8px;background:var(--bg);overflow:hidden}
+.sim .in span{padding:0 10px;color:var(--mute);font-weight:600}
+.sim input{all:unset;box-sizing:border-box;flex:1;padding:10px;font-size:16px;font-weight:600;width:100%}
+.sim .in:focus-within{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.linkbtn{all:unset;cursor:pointer;color:var(--blue);font-weight:600;font-size:14.5px;margin-top:12px;text-decoration:underline}
+.simout{background:linear-gradient(160deg,#10152b,#1a2a6c);color:#eef1fb;border-radius:12px;padding:22px;display:flex;flex-direction:column;gap:6px;align-self:start}
+.simout .big{font-size:clamp(40px,5vw,56px);color:#fff;letter-spacing:-.03em;line-height:1.05}
+.simout .small{color:#c5cdf0}
+.simbars{display:grid;gap:10px;margin:12px 0}
+.simbars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14px}
+.simbars i{grid-column:1/-1;height:9px;border-radius:5px;background:rgba(255,255,255,.12);position:relative;overflow:hidden}
+.simbars i b{position:absolute;inset:0 auto 0 0;background:linear-gradient(90deg,#ff7a45,#ffb48e);border-radius:5px;transition:width .6s ease}
+.formula{font-size:13.5px;color:#c5cdf0;margin:0}
+.formula b{color:#fff}
+.simout .muted{color:#a7afcb}
+.bhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px}
+.sel{display:flex;flex-direction:column;gap:4px;font-size:14px;font-weight:600}
+.sel select{font:inherit;font-weight:600;padding:9px 12px;border-radius:8px;border:1.5px solid var(--rule);background:var(--bg);color:var(--ink);min-height:44px}
+.brief{border:1px solid var(--rule);border-top:6px solid var(--blue);border-radius:12px;padding:clamp(18px,3vw,34px);margin-top:16px;background:var(--bg)}
+.brief .bt{display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px 20px;border-bottom:1px solid var(--rule);padding-bottom:12px;margin-bottom:16px;font-size:14px;color:var(--mute)}
+.brief h4{font-size:24px;margin:0 0 6px;letter-spacing:-.01em}
+.brief .bgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}
+.brief .bgrid div{background:var(--plane2);border-radius:8px;padding:12px}
+.brief .bgrid span{display:block;font-size:13px;color:var(--mute)}
+.brief .bgrid b{font-size:17px}
+.brief h5{font-size:16px;margin:18px 0 6px}
+.brief ol{margin:0;padding-left:20px}
+.brief li{margin-bottom:6px}
+.brief .fine{font-size:12.5px;color:var(--mute);margin:18px 0 0;border-top:1px solid var(--rule);padding-top:10px}
+.dfilt{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin-bottom:16px}
+.dk{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}
+.dk div{border:1px solid var(--rule);border-radius:10px;padding:14px}
+.dk span{display:block;font-size:13.5px;color:var(--mute)}
+.dk b{font-size:clamp(22px,2.4vw,28px);letter-spacing:-.02em}
+.dk small{display:block;font-size:13px;color:var(--mute)}
+.dk .warn b{color:#c8452e}
+.dgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:18px}
+.card{border:1px solid var(--rule);border-radius:12px;padding:18px;background:var(--bg)}
+.card h3{margin-bottom:12px}
+.lbars{display:grid;gap:12px}
+.lbars div{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14.5px}
+.lbars i{grid-column:1/-1;height:12px;border-radius:6px;background:var(--plane);position:relative;overflow:hidden}
+.lbars i b{position:absolute;inset:0 auto 0 0;background:var(--yel);border-radius:6px;transition:width .6s}
+.lbars div:not(:first-child) i b{background:var(--blue)}
+.mtable{overflow-x:auto}
+.mtable table{border-collapse:collapse;width:100%;font-size:14px;font-variant-numeric:tabular-nums}
+.mtable th,.mtable td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--rule);white-space:nowrap}
+.mtable th:first-child,.mtable td:first-child{text-align:left;white-space:normal;min-width:9em}
+.mtable thead th{font-size:13px;color:var(--mute);font-weight:600}
+.mtable tr.tot td{font-weight:700}
+.mtable td.hi{background:color-mix(in srgb,var(--yel) 22%,transparent)}
+.evgrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.evgrid button{all:unset;box-sizing:border-box;cursor:pointer;background:var(--bg);border:1.5px solid var(--rule);border-radius:12px;padding:16px;display:flex;gap:12px;align-items:flex-start}
+.evgrid button svg{width:34px;height:34px;flex:none;color:var(--blue)}
+.evgrid button b{display:block;font-size:16px}
+.evgrid button span{font-size:14px;color:var(--mute)}
+.evgrid button[aria-pressed=true]{border-color:var(--blue);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.evgrid button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.evdoc{margin-top:16px;background:var(--bg);border:1px solid var(--rule);border-radius:12px;padding:18px}
+.evdoc h3{margin-bottom:4px}
+.evdoc table{border-collapse:collapse;width:100%;font-size:14px;margin-top:10px}
+.evdoc th,.evdoc td{text-align:left;padding:8px;border-bottom:1px solid var(--rule);vertical-align:top}
+.evdoc th{font-size:13px;color:var(--mute);font-weight:600}
+.evdoc .tw{overflow-x:auto}
+.pill{display:inline-block;border-radius:20px;padding:1px 10px;font-size:12.5px;font-weight:700;white-space:nowrap}
+.pill.o{background:color-mix(in srgb,#c8452e 18%,transparent);color:light-dark(#a3301c,#ff9c86)}
+.pill.p{background:color-mix(in srgb,#e3a32f 22%,transparent);color:light-dark(#8a5a00,#ffcf70)}
+.pill.v{background:color-mix(in srgb,#0b8a5a 18%,transparent);color:light-dark(#05794a,#4fd69b)}
+.kan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:10px}
+.kan>div{background:var(--plane2);border-radius:10px;padding:12px}
+.kan h4{margin:0 0 8px;font-size:14.5px}
+.kan p{background:var(--bg);border:1px solid var(--rule);border-radius:8px;padding:10px;margin:0 0 8px;font-size:14px}
+.kan p small{display:block;color:var(--mute)}
+.opts2{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.opts2 button{all:unset;box-sizing:border-box;cursor:pointer;border:1.5px solid var(--rule);border-radius:12px;padding:16px;display:flex;flex-direction:column;gap:6px;background:var(--bg)}
+.opts2 button b{font-size:16px}
+.opts2 button span{font-size:14px;color:var(--mute)}
+.opts2 button small{font-size:13px;font-weight:700;color:var(--blue)}
+.opts2 button[aria-checked=true]{border-color:var(--blue);background:var(--plane2);box-shadow:0 0 0 3px color-mix(in srgb,var(--blue) 25%,transparent)}
+.opts2 button:focus-visible{outline:3px solid var(--yel);outline-offset:2px}
+.challenge{background:linear-gradient(160deg,#10152b 0%,#1a2a6c 60%,#2347d6 100%);color:#eef1fb}
+.challenge h2{color:#fff}
+.challenge .scen{font-size:clamp(19px,2.2vw,24px);color:#fff;margin:12px 0 18px;max-width:34em}
+.chopts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.chopts button{all:unset;box-sizing:border-box;cursor:pointer;padding:16px 18px;border-radius:12px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.2);font-weight:600;color:#fff}
+.chopts button:hover{background:rgba(255,255,255,.12)}
+.chopts button.right{background:rgba(11,138,90,.35);border-color:#4fd69b}
+.chopts button.wrong{background:rgba(200,69,46,.3);border-color:#ff9c86}
+.chopts button:focus-visible{outline:3px solid var(--yel)}
+.chres{margin-top:16px;color:#dbe2fd;max-width:46em}
+.chres b{color:#fff}
+.chres a{color:#ffb48e;font-weight:700}
+@media(max-width:1000px){.hgrid,.pgrid,.dgrid{grid-template-columns:minmax(0,1fr)}.scorecard{position:static}.trace{grid-template-columns:repeat(4,minmax(0,1fr));row-gap:10px}.trace li:nth-child(4n):after{display:none}.opts2{grid-template-columns:repeat(2,minmax(0,1fr))}.tdetail{grid-template-columns:repeat(2,minmax(0,1fr))}.dk{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:700px){.inds,.evgrid{grid-template-columns:minmax(0,1fr)}.stepper{grid-template-columns:repeat(2,minmax(0,1fr))}.chips{grid-template-columns:minmax(0,1fr)}.sim{grid-template-columns:minmax(0,1fr)}.brief .bgrid{grid-template-columns:minmax(0,1fr)}.chopts{grid-template-columns:minmax(0,1fr)}.kan{grid-template-columns:minmax(0,1fr)}.opts2{grid-template-columns:minmax(0,1fr)}.trace{grid-template-columns:repeat(2,minmax(0,1fr))}.trace li:nth-child(2n):after{display:none}}
+@media print{
+ body.pb>*:not(#printArea){display:none!important}
+ #printArea{display:block!important}
+ #printArea .brief{border:0;padding:0;margin:0}
+}
+#printArea{display:none}
+.lhero .lead{color:#fff}
+.pctrev{display:inline-block;align-self:flex-start;background:rgba(255,122,69,.18);color:#ffb48e;font-weight:700;border-radius:6px;padding:2px 9px;font-size:14px;margin-top:4px}
+.dk .txt b{font-size:18px;line-height:1.25;display:block}
+@media(min-width:1001px){.dgrid{grid-template-columns:minmax(0,1fr) minmax(0,1.4fr)}}
+.crumb{background:#10152b;color:#c5cdf0;font-size:14px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.1)}
+.crumb .wrap{display:flex;gap:8px;align-items:center}
+.crumb a{color:#fff;font-weight:600}
+</style>
+</head>
+<body>
+<nav aria-label="Main"><div class="wrap"><a class="brand" href="index.html">Simple Business Strategies</a>
+<div class="links"><a href="index.html">Home</a><a href="#industries">Industries</a><a href="#lab">The lab</a><a href="#evidence">Evidence room</a><a href="#privacy">Privacy</a><a href="sample-dashboard.html">Sample dashboards</a></div>
+<a class="btn" href="https://calendar.app.google/9B4sYfi5GriuHwUi7" target="_blank" rel="noopener" style="min-height:40px;padding:0 16px;font-size:14.5px">Book a discovery call</a></div></nav>
+<div class="crumb"><div class="wrap"><a href="index.html">Simple Business Strategies</a><span aria-hidden="true">›</span><span>Margin Integrity Lab</span></div></div>
+<header class="lhero band" id="top" style="padding-top:40px">
+  <div class="wrap hgrid">
+    <div>
+      <span class="ptag">FREE · 5 MINUTES · NO DATA NEEDED</span>
+      <h1>The Margin Integrity Lab</h1>
+      <p class="lead" id="heroQ"></p>
+      <p class="lead2">Answer five questions about how your business checks its numbers. The lab scores your controls, traces where money can slip, estimates what it could be costing you, and writes a one-page brief you can keep.</p>
+      <div class="cta"><a class="btn y" href="#lab">Start the five-minute lab</a><a class="btn gw" href="#evidence">Explore the sample evidence</a></div>
+      <ul class="chips"><li><b>Interactive</b> Every answer updates the result</li><li><b>Transparent</b> Formulas shown, nothing hidden</li><li><b>Private</b> Runs in your browser; nothing is sent unless you choose</li></ul>
+    </div>
+    <aside class="preview" aria-live="polite">
+      <div class="pvtop"><span>Your live result</span><b id="pvInd"></b></div>
+      <div class="pvring"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="12"/><circle id="pvArc" cx="60" cy="60" r="50" fill="none" stroke="#ff7a45" stroke-width="12" stroke-linecap="round" stroke-dasharray="0 400" transform="rotate(-90 60 60)"/></svg><div><b id="pvScore">–</b><span id="pvRate">Not tested yet</span></div></div>
+      <dl>
+        <div><dt>Priority area</dt><dd id="pvArea">–</dd></div>
+        <div><dt>Illustrative yearly exposure</dt><dd id="pvExp">–</dd></div>
+        <div><dt>Recommended first test</dt><dd id="pvTest">–</dd></div>
+        <div><dt>Data needed to start</dt><dd>None for the lab · limited for the test</dd></div>
+      </dl>
+    </aside>
+  </div>
+</header>
+
+<section id="industries" class="band wrap">
+  <div class="head"><h2>1. Choose your industry</h2><p>Each version uses questions, money trails and numbers that fit how that kind of business really runs.</p></div>
+  <div class="inds" id="inds" role="radiogroup" aria-label="Industry"></div>
+</section>
+
+<section id="lab" class="band grey">
+  <div class="wrap">
+    <div class="head"><h2>2. Run the lab</h2><p id="labTitle">Four short steps. Your answers stay in this page.</p></div>
+    <ol class="stepper" id="stepper" role="tablist" aria-label="Lab steps">
+      <li><button role="tab" data-s="0" aria-selected="true"><i>1</i>Diagnostic</button></li>
+      <li><button role="tab" data-s="1"><i>2</i>Trace the money</button></li>
+      <li><button role="tab" data-s="2"><i>3</i>Leak simulator</button></li>
+      <li><button role="tab" data-s="3"><i>4</i>Management brief</button></li>
+    </ol>
+
+    <div class="panel" data-p="0" role="tabpanel">
+      <div class="pgrid">
+        <div>
+          <h3>Five-minute control diagnostic</h3>
+          <p class="muted">For each question, pick the answer that is true most weeks, not on a good week.</p>
+          <ol class="dq" id="qs"></ol>
+        </div>
+        <div class="scorecard" aria-live="polite">
+          <div class="ring"><svg viewBox="0 0 160 160" aria-hidden="true"><circle cx="80" cy="80" r="66" fill="none" stroke="var(--plane)" stroke-width="16"/><circle id="scArc" cx="80" cy="80" r="66" fill="none" stroke="var(--blue)" stroke-width="16" stroke-linecap="round" stroke-dasharray="0 500" transform="rotate(-90 80 80)"/></svg><div><b id="scNum">0</b><span>out of 100</span></div></div>
+          <p class="rating" id="scRate">Answer the questions to see your score</p>
+          <ul class="ctl" id="ctlList"></ul>
+          <p class="muted small" id="scNote"></p>
+          <button class="btn" type="button" data-go="1">Next: trace the money</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" data-p="1" role="tabpanel" hidden>
+      <h3>Trace the money</h3>
+      <p class="muted">Follow a dollar through the operating cycle. Stages your answers flagged are marked <span class="flagtxt">check this</span>. Select any stage to see what can go wrong and the evidence that proves it didn't.</p>
+      <ol class="trace" id="trace"></ol>
+      <div class="tdetail" id="tdetail" aria-live="polite"></div>
+      <button class="btn" type="button" data-go="2">Next: size the leak</button>
+    </div>
+
+    <div class="panel" data-p="2" role="tabpanel" hidden>
+      <div class="pgrid">
+        <div>
+          <h3>Leak simulator</h3>
+          <p class="muted">Rough, non-sensitive estimates are enough. Change any number to fit your business.</p>
+          <div class="sim" id="sim"></div>
+          <button class="linkbtn" type="button" id="simReset">Reset to typical values</button>
+        </div>
+        <div class="simout" aria-live="polite">
+          <span class="small">Illustrative yearly exposure</span>
+          <b class="big" id="simTotal">$0</b>
+          <span class="small" id="simMonth"></span><span class="pctrev" id="simPct"></span>
+          <div class="simbars" id="simBars"></div>
+          <p class="formula"><b>How it's worked out:</b> <span id="simFormula"></span></p>
+          <p class="muted small">An illustration from your estimates, not a measured finding. A real review measures each line from your records.</p>
+          <button class="btn" type="button" data-go="3">Next: see your brief</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="panel" data-p="3" role="tabpanel" hidden>
+      <div class="bhead">
+        <div><h3>Management brief</h3><p class="muted">Written from your answers. Choose who will read it.</p></div>
+        <label class="sel">Reader<select id="reader"><option value="owner">Owner / Principal</option><option value="ops">Operations Manager</option><option value="fin">Finance / Accounting</option><option value="loc">Location Manager</option></select></label>
+      </div>
+      <article class="brief" id="brief"></article>
+      <div class="cta"><button class="btn" type="button" id="printBrief">Save as PDF or print</button><button class="btn ghost" type="button" id="dlBrief">Download brief</button><a class="btn ghost" href="#contact" id="discuss">Discuss this result</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="drill" class="band wrap">
+  <div class="head"><h2>3. See it in real numbers</h2><p id="drillSub"></p></div>
+  <div class="dfilt">
+    <label class="sel">From<select id="mFrom"></select></label>
+    <label class="sel">To<select id="mTo"></select></label>
+    <a class="btn ghost" id="dashLink" target="_blank" rel="noopener">Open the full dashboard</a>
+  </div>
+  <div class="dk" id="dk"></div>
+  <div class="dgrid">
+    <div class="card"><h3>Where the controllable money went</h3><div class="lbars" id="lbars"></div></div>
+    <div class="card"><h3>Month by month</h3><div class="mtable"><table id="mtab"></table></div></div>
+  </div>
+</section>
+
+<section id="evidence" class="band grey">
+  <div class="wrap">
+    <div class="head"><h2>4. The evidence room</h2><p>What a real engagement hands you, shown here with the fictional sample business. Select a document to open it.</p></div>
+    <div class="evgrid" id="evgrid"></div>
+    <div class="evdoc" id="evdoc" aria-live="polite"></div>
+    <div class="cta"><a class="btn" id="dlWb">Download the full sample workbook (.xlsx)</a><button class="btn ghost" type="button" id="dlReg">Download the exception register (.csv)</button></div>
+  </div>
+</section>
+
+<section id="privacy" class="band wrap">
+  <div class="head"><h2>5. Choose how your data would be handled</h2><p>Pick the working method you'd be comfortable with. It flows into your brief and the data-control plan.</p></div>
+  <div class="opts2" id="opts" role="radiogroup" aria-label="Data-control method"></div>
+</section>
+
+<section class="band challenge">
+  <div class="wrap">
+    <span class="ptag">EXECUTIVE CHALLENGE</span>
+    <h2>What would management do next?</h2>
+    <p class="scen" id="chScen"></p>
+    <div class="chopts" id="chOpts"></div>
+    <div class="chres" id="chRes" aria-live="polite"></div>
+  </div>
+</section>
+
+<section id="contact" class="band grey">
+  <div class="wrap two">
+    <div>
+      <h2 style="margin-bottom:16px">Check your result against real records</h2>
+      <p class="muted">Used "Discuss this result"? Your lab summary is already in the message box. We'll confirm the business question, available systems, privacy expectations, feasibility, scope, schedule and terms. No raw data is required for this conversation.</p>
+      <div class="book">
+        <h3>Book a free 30-minute call</h3>
+        <p>Pick a time that suits you from the live calendar. You'll get a confirmation by email.</p>
+        <a class="btn" href="https://calendar.app.google/9B4sYfi5GriuHwUi7" target="_blank" rel="noopener">Choose a time</a>
+      </div>
+      <p class="small" style="margin:24px 0 4px">Call or text (preferred)</p>
+      <p class="big"><a href="tel:+12148970339" style="text-decoration:none">(214) 897-0339</a></p>
+      <p class="small" style="margin:20px 0 4px">Email</p>
+      <p class="big" style="font-size:clamp(18px,2vw,22px)"><a href="mailto:simplebusinessstra@gmail.com">simplebusinessstra@gmail.com</a></p>
+      <p class="small" style="margin:20px 0 4px">LinkedIn</p>
+      <p style="margin:0"><a class="li" href="https://www.linkedin.com/in/samson-a-31223a2b/" target="_blank" rel="noopener">Samson Akomolafe</a></p>
+    </div>
+    <form id="f" novalidate>
+      <label>Name<input id="f-name" autocomplete="name" required></label>
+      <label>Business<input id="f-co" autocomplete="organization"></label>
+      <label>Email<input id="f-email" type="email" autocomplete="email" required></label>
+      <label>Phone<input id="f-tel" type="tel" autocomplete="tel"></label>
+      <label class="full">Preferred data-control option<select id="f-opt"><option>Not sure yet, let's discuss</option><option>Option 1: Analysis inside your environment</option><option>Option 2: Limited, de-identified extract</option><option>Option 3: Client-run analysis</option></select></label>
+      <label class="full">Which number or process don't you fully trust?<textarea id="f-msg" required placeholder="Please don't include customer names, passwords or financial account details."></textarea></label>
+      <input type="checkbox" name="botcheck" id="f-bot" style="display:none" tabindex="-1" autocomplete="off">
+      <p class="small" style="grid-column:1/-1;margin:0">Prefer to write? Send a message and we'll reply within two business days.</p>
+      <p class="err" id="f-err" aria-live="polite"></p>
+      <div><button class="btn" type="submit" id="f-send">Send message</button></div>
+      <div class="done" id="thanks" aria-live="polite"><p style="margin:0"><b>Thank you, your message has been sent.</b> We'll reply within two business days. For anything urgent, call or text (214) 897-0339.</p></div>
+      <div class="done" id="done" aria-live="polite">
+        <p style="margin-top:0"><b>We couldn't send your message just now.</b> Please copy it and email it to simplebusinessstra@gmail.com, or call or text (214) 897-0339.</p>
+        <pre id="out"></pre>
+        <div class="cta" style="margin-top:12px"><button class="btn" type="button" id="copy">Copy message</button><a class="btn ghost" id="mail" href="#">Open in email</a></div>
+      </div>
+    </form>
+  </div>
+</section>
+<footer class="band" style="padding-block:28px">
+  <div class="wrap">
+    <span>© <span id="yr"></span> Simple Business Strategies LLC · Dallas, Texas</span>
+    <span><span class="phone">(214) 897-0339</span> · <a href="https://www.linkedin.com/in/samson-a-31223a2b/" target="_blank" rel="noopener">LinkedIn</a></span>
+  </div>
+</footer>
+<script>
+const IND={
+restaurant:{cg:[[0],[1],[2,3,4]],name:'Restaurant',short:'Restaurants',key:'restaurant',unit:'tickets',offer:'Restaurant Ticket-to-Margin Lab',
+ blurb:'Tickets, menu economics, labor shifts, waste and remakes.',
+ hero:'Can restaurant margin be trusted from ticket to table contribution?',
+ qs:[['Are discounts and their reasons reviewed by manager and channel?',2],['Are menu prices compared with current unit food cost?',0],['Are scheduled and worked labor hours reconciled?',5],['Are remakes and remake cost investigated?',4],['Is waste reviewed by category and reason?',6]],
+ controls:['Ticket integrity','Menu contribution','Labor and waste control'],
+ trace:[['Menu','Price or cost stale','Menu item, price, food cost','Owner / Chef','Contribution misstated'],['Order','Ticket incomplete','Order ID and channel','Manager','Revenue not captured'],['Discount','Reason not governed','Discount and reason','Manager','Margin reduced without review'],['Preparation','Food cost variance','Item-level unit cost','Chef','Portion or cost variance'],['Service','Remake occurs','Remake and cause evidence','Shift Lead','Quality loss hidden'],['Labor','Worked hours exceed plan','Labor shifts','General Manager','Labor pressure rises'],['Waste','Loss not classified','Waste log','Kitchen Lead','Waste repeats'],['Review','No action owner','Exception register','Owner','Same issue recurs']],
+ sim:[['Monthly net sales','$',180000,1000],['Uncontrolled discount rate','%',1.5,.1],['Food-cost variance','%',2,.1],['Monthly labor cost','$',52000,500],['Labor over plan','%',4,.5],['Monthly waste and remake cost','$',1800,100]],
+ rev:v=>v[0],f:v=>[['Uncontrolled discounts',v[0]*v[1]/100],['Food-cost variance',v[0]*v[2]/100],['Labor over plan',v[3]*v[4]/100],['Waste and remakes',v[5]]],
+ formula:'sales × discount % + sales × food-cost variance % + labor × over-plan % + waste and remakes, per month × 12',
+ ch:['Sales look strong, but contribution may be overstated.',['Use net sales only','Raise every menu price','Reconcile ticket, item cost, fee, remake, labor and waste evidence','Wait for year-end'],2,'Strong sales can hide a thin plate. Reconciling each ticket against item cost, app fees, remakes, labor and waste shows which items and shifts really earn money, before any price changes.'],
+ ev:4},
+automotive:{cg:[[0,2],[1,3],[4]],name:'Automotive Repair',short:'Auto repair',key:'automotive',unit:'repair orders',offer:'Automotive Repair-Order Margin Lab',
+ blurb:'Repair orders, technician time, parts and comebacks.',
+ hero:'Can repair-order margin be trusted from open time to completed repair?',
+ qs:[['Are billed hours compared with actual technician hours?',4],['Are parts waits and supplier backorders reviewed?',3],['Are discounts and their reasons governed?',5],['Are mis-ordered parts and their costs assigned?',3],['Are comebacks classified by cause and cost?',6]],
+ controls:['Labor-efficiency control','Parts integrity','Comeback register'],
+ trace:[['Service','Standard unclear','Service code and standard hours','Service Advisor','Quote inconsistent'],['Open RO','Source or scope incomplete','Repair order','Advisor','Work enters incorrectly'],['Diagnosis','Actual time grows','Actual hours','Technician','Efficiency falls'],['Parts','Wait or mis-order','Parts wait and mis-order','Parts Manager','Cycle time and cost rise'],['Repair','Billed vs actual gap','Billed and actual hours','Shop Foreman','Labor margin weak'],['Discount','Reason ungoverned','Discount record','Manager','Price leakage'],['Comeback','Cause not closed','Comeback cause and cost','Foreman','Rework repeats'],['Review','Capacity not reconciled','Timesheets','Owner','Paid time not explained']],
+ sim:[['Repair orders per month','#',900,10],['Average labor sale per RO','$',280,5],['Labor efficiency gap','%',6,.5],['Monthly parts sales','$',160000,1000],['Parts-margin gap','%',2,.1],['Monthly comeback and mis-order cost','$',3500,100]],
+ rev:v=>v[0]*v[1]+v[3],f:v=>[['Labor efficiency gap',v[0]*v[1]*v[2]/100],['Parts-margin gap',v[3]*v[4]/100],['Comebacks and mis-orders',v[5]]],
+ formula:'ROs × labor sale × efficiency gap % + parts sales × margin gap % + comebacks and mis-orders, per month × 12',
+ ch:['The repair order is profitable until hidden costs are included.',['Trust the labor sale','Blame the technician','Reconcile billed time, actual time, parts and comeback evidence','Ignore one RO'],2,'The labor sale only tells half the story. Lining up billed against actual hours, parts waits and mis-orders, and comeback costs shows where margin slips, without blaming anyone before the evidence is in.'],
+ ev:4},
+insurance:{cg:[[0],[1,2,4],[3]],name:'Insurance Agency',short:'Insurance',key:'insurance',unit:'policies',offer:'Insurance Policy-Value Lab',
+ blurb:'Lead cost, commission splits, servicing, cancellations and chargebacks.',
+ hero:'Can policy value be trusted after acquisition, servicing, rework and chargebacks?',
+ qs:[['Is lead cost connected to bound policies?',0],['Are commission and producer splits reconciled?',3],['Is servicing effort measured by product and carrier?',4],['Are 90-day cancellations and chargebacks investigated?',6],['Is application rework and its cost assigned?',5]],
+ controls:['Lead-to-bind control','Policy contribution','Retention exception'],
+ trace:[['Lead','Cost not attributable','Lead source and cost','Marketing','Acquisition return unclear'],['Quote','Product fit weak','Line and product','Producer','Low-quality opportunity'],['Bind','Policy linkage missing','Policy ID and bind date','Producer','Bound result incomplete'],['Commission','Split incorrect','Commission and split','Finance','Revenue misstated'],['Service','Workload omitted','Servicing minutes and cost','CSR Manager','Policy value overstated'],['Rework','Application returns','Rework and cost','Producer','Acquisition cost rises'],['Cancellation','Early lapse','Cancel reason','Retention Lead','Value reverses'],['Chargeback','Revenue reversed','Chargeback record','Finance','Commission not retained']],
+ sim:[['Policies bound per month','#',250,5],['Average commission per policy','$',220,5],['Early cancellation rate','%',7,.5],['Average chargeback per cancellation','$',160,5],['Monthly servicing cost','$',18000,500],['Servicing over plan','%',10,1],['Monthly application rework cost','$',2500,100]],
+ rev:v=>v[0]*v[1],f:v=>[['Chargebacks on early cancellations',v[0]*v[2]/100*v[3]],['Lost commission on cancellations',v[0]*v[2]/100*v[1]*.5],['Servicing over plan',v[4]*v[5]/100],['Application rework',v[6]]],
+ formula:'policies × cancellation % × (chargeback + half the commission) + servicing × over-plan % + rework, per month × 12',
+ ch:['A bound policy may not create retained value.',['Count the original commission','Focus only on premium','Reconcile acquisition, service, rework, cancellation and chargeback','Wait for renewal'],2,'Commission at bind is not money kept. Following each policy from lead cost through servicing, rework, cancellation and chargeback shows which producers, products and lead sources actually build value.'],
+ ev:6},
+landscaping:{cg:[[0,2],[1],[3,4]],name:'Landscaping',short:'Landscaping',key:'landscaping',unit:'visits',offer:'Landscaping Visit-Margin Lab',
+ blurb:'Crew hours, drive time, materials, redos and lead cost.',
+ hero:'Can service-visit margin be trusted after crew time, materials, drive time and redos?',
+ qs:[['Are planned and actual crew hours compared by service?',3],['Is drive time included in route and visit review?',2],['Are materials assigned to visits?',4],['Are redos classified by cause and cost?',6],['Is lead cost connected to won work?',0]],
+ controls:['Visit-margin control','Route and capacity','Redo register'],
+ trace:[['Lead','Acquisition cost lost','Source, cost, won','Marketing','Lead return unclear'],['Schedule','Route mismatch','Date, time, crew','Operations','Drive time expands'],['Travel','Unproductive time','Drive minutes','Crew Lead','Capacity consumed'],['Service','Hours exceed plan','Planned vs actual hours','Crew Lead','Visit margin weak'],['Materials','Cost not assigned','Materials cost','Operations','Margin overstated'],['Discount','Reason not governed','Discount reason','Manager','Price leakage'],['Redo','Cause not closed','Redo cause and cost','Quality Lead','Rework repeats'],['Review','Paid time unexplained','Crew timesheet','Owner','Crew capacity unclear']],
+ sim:[['Service visits per month','#',1100,10],['Average visit price','$',105,1],['Excess crew hours per visit','hrs',.2,.05],['Loaded crew cost per hour','$',62,1],['Excess drive minutes per visit','min',8,1],['Monthly redo cost','$',2800,100]],
+ rev:v=>v[0]*v[1],f:v=>[['Crew hours over plan',v[0]*v[2]*v[3]],['Excess drive time',v[0]*v[4]/60*v[3]],['Redo visits',v[5]]],
+ formula:'visits × excess crew hours × crew cost + visits × excess drive minutes ÷ 60 × crew cost + redos, per month × 12',
+ ch:['A full crew schedule may still hide weak visit margin.',['Judge by schedule fullness','Raise every price','Reconcile visit, crew, route, materials and redo evidence','Ignore weather'],2,'A busy board is not a profitable board. Comparing planned with actual crew hours, drive minutes, materials and redos by visit shows which routes and services pay, and which only look full.'],
+ ev:3},
+hvac:{cg:[[0,2],[1],[3,4]],name:'HVAC & Field Services',short:'HVAC',key:'hvac',unit:'jobs',offer:'HVAC Job-Margin & Technician-Capacity Lab',
+ blurb:'Quoted vs actual hours, travel, parts, callbacks and lead cost.',
+ hero:'Can HVAC job margin be trusted after labor, travel, parts, discounts and callbacks?',
+ qs:[['Are quoted and actual hours compared by service and technician?',4],['Is travel time included in job and capacity review?',3],['Are parts costs assigned to each job?',5],['Are callbacks classified by cause and cost?',6],['Is lead cost connected to converted jobs?',0]],
+ controls:['Job-margin control','Technician-capacity control','Callback and lead register'],
+ trace:[['Lead','Acquisition return unclear','Source, cost, converted, job ID','Marketing','Lead cost not tied to work'],['Quote','Standard not aligned','Service and quoted hours','Service Advisor','Quote misses expected work'],['Dispatch','Skill or route mismatch','Date, time, technician','Service Manager','Travel expands'],['Travel','Capacity consumed','Travel hours','Dispatch','Paid time not productive'],['Job','Actual exceeds quote','Quoted and actual hours','Technician Lead','Labor margin weak'],['Parts','Cost or discount gap','Parts cost and discount','Parts / Finance','Job margin overstated'],['Callback','Cause not closed','Callback cause and cost','Operations','Rework repeats'],['Review','Paid time not reconciled','Timesheets and overtime','Owner','Technician capacity unclear']],
+ sim:[['Jobs per month','#',420,5],['Average job price','$',480,5],['Excess hours per job','hrs',.25,.05],['Loaded technician cost per hour','$',48,1],['Excess travel hours per job','hrs',.15,.05],['Monthly callback cost','$',3200,100]],
+ rev:v=>v[0]*v[1],f:v=>[['Hours over quote',v[0]*v[2]*v[3]],['Excess travel time',v[0]*v[4]*v[3]],['Callbacks',v[5]]],
+ formula:'jobs × excess hours × tech cost + jobs × excess travel hours × tech cost + callbacks, per month × 12',
+ ch:['A completed HVAC job may still hide weak margin.',['Trust the job price','Blame dispatch','Reconcile quote, actual time, travel, parts, discount and callback evidence','Ignore one job'],2,'A closed ticket is not a profitable one. Comparing quote to actual time, travel, parts, discounts and callbacks per job shows which services and technicians carry margin, and where capacity disappears.'],
+ ev:4},
+builder:{cg:[[0,4],[1,3],[2]],name:'Home Builder',short:'Home builders',key:'builder',unit:'homes',offer:'Home Builder Contract-to-Closing Lab',
+ blurb:'Change orders, subcontractor draws, schedule delays and inspections.',
+ hero:'Can home margin be trusted from signed contract to closing?',
+ qs:[['Are change orders priced and signed before the work starts?',6],['Are subcontractor invoices matched to scope and draw schedule?',3],['Are schedule delays and carrying costs tracked home by home?',2],['Are failed inspections traced to the trade, with backcharges?',4],['Are upgrade selections priced at current material cost?',1]],
+ controls:['Change-order control','Draw and subcontract integrity','Schedule and carrying-cost control'],
+ trace:[['Contract','Base price set on old costs','Signed contract and budget','Owner','Margin set too thin at signing'],['Selections','Upgrade priced below cost','Selection sheet and supplier quote','Design Coordinator','Upgrade sold at a loss'],['Schedule','Delay not recorded','Planned vs actual phase dates','Superintendent','Interest and standby pile up'],['Subcontract','Invoice exceeds scope','Bid, invoice and draw','Project Manager','Paid for work not done'],['Inspection','Failure not traced','Inspection result and trade','Superintendent','Rework absorbed by builder'],['Materials','Over-ordering and waste','Purchase orders and returns','Purchasing','Material cost creeps up'],['Change order','Work before signature','Signed change order','Sales / PM','Extra work never billed'],['Closing','Costs not reconciled','Final job-cost report','Owner / Finance','True margin unknown']],
+ sim:[['Homes closed per year','#',24,1],['Average sale price','$',410000,5000],['Extra build days per home','days',15,1],['Carrying cost per day (interest, standby)','$',115,5],['Material waste over plan','%',1.5,.1],['Rework and unbilled changes per home','$',3200,100]],
+ rev:v=>v[0]*v[1]/12,f:v=>[['Delay carrying cost',v[0]*v[2]*v[3]/12],['Material waste over plan',v[0]*v[1]*.45*v[4]/100/12],['Rework and unbilled changes',v[0]*v[5]/12]],
+ formula:'homes × (extra days × carrying cost + sale price × 45% materials × waste % + rework and unbilled changes), per year',
+ ch:['The home closed on budget, but did it keep its margin?',['Trust the closing statement','Push subcontractors for lower bids','Reconcile contract, change orders, draws, inspections, delays and materials','Wait for year-end accounts'],2,'A closing statement shows the price, not the leaks. Matching each home\'s contract to its signed change orders, subcontractor draws, inspection rework, delay days and material orders shows where margin went, before the next contract is priced.'],
+ ev:6}};
+
+const MON={"restaurant": {"company": "Lakewood Table (fictional) \u00b7 Dallas \u00b7 closed Mondays", "label": "Restaurant", "file": "restaurant-sample-data.xlsx", "rows": 117644, "gross": [223123, 231266, 226444, 227318, 249730, 240317], "leaks": [{"k": "Comps and discounts", "ctl": 1, "m": [2136, 1745, 1828, 1554, 1985, 1943]}, {"k": "Food cost", "ctl": 0, "m": [71645, 74318, 72851, 72844, 80209, 77603]}, {"k": "Labor the service needed", "ctl": 0, "m": [45327, 48930, 46921, 46918, 49394, 46181]}, {"k": "Overstaffing", "ctl": 1, "m": [11461, 12636, 12041, 12173, 12702, 10290]}, {"k": "Food waste", "ctl": 1, "m": [4214, 5792, 5800, 4267, 4759, 2486]}, {"k": "Delivery app fees", "ctl": 1, "m": [9017, 9406, 9574, 11561, 12463, 10433]}, {"k": "Remakes", "ctl": 1, "m": [651, 613, 575, 534, 700, 612]}], "acts": ["Cut one server and one line cook on Tuesday and Wednesday nights", "Prep to the forecast, not the weekday", "Feature the puzzles and reprice a plowhorse"]}, "automotive": {"company": "Garland Road Auto Care (fictional) \u00b7 Dallas \u00b7 6 bays, 5 technicians", "label": "Automotive", "file": "automotive-sample-data.xlsx", "rows": 6390, "gross": [221735, 213505, 200248, 169160, 203487, 192140], "leaks": [{"k": "Coupons and discounts", "ctl": 1, "m": [7397, 7242, 6182, 5710, 7326, 6219]}, {"k": "Parts", "ctl": 0, "m": [66511, 58406, 60265, 47857, 58700, 59844]}, {"k": "Technician pay on billed hours", "ctl": 0, "m": [34371, 35083, 31252, 27448, 32699, 29497]}, {"k": "Unbilled tech time", "ctl": 1, "m": [9553, 10408, 10706, 16235, 11090, 9708]}, {"k": "Parts mis-orders", "ctl": 1, "m": [559, 541, 597, 237, 574, 520]}, {"k": "Comebacks", "ctl": 1, "m": [2184, 2262, 2414, 1642, 2297, 1988]}], "acts": ["Get ahead of parts delays", "Peer-check T3's major repairs", "Rethink coupon mailer"]}, "insurance": {"company": "Lone Star Shield Insurance Agency (fictional) \u00b7 Dallas \u00b7 4 producers, 3 service reps", "label": "Insurance", "file": "insurance-sample-data.xlsx", "rows": 11372, "gross": [68301, 79362, 69516, 81194, 86717, 77550], "leaks": [{"k": "Producer commission splits", "ctl": 0, "m": [23905, 27777, 24330, 28418, 30351, 27142]}, {"k": "Servicing policies", "ctl": 0, "m": [9363, 10831, 9504, 10005, 11763, 9732]}, {"k": "Bought leads", "ctl": 1, "m": [6936, 8364, 9108, 9348, 9024, 5904]}, {"k": "Claims calls (unpaid service)", "ctl": 1, "m": [5344, 2155, 1396, 1501, 1668, 1554]}, {"k": "Idle service time", "ctl": 1, "m": [1535, 2365, 2648, 2687, 762, 1617]}, {"k": "Cancellation chargebacks", "ctl": 1, "m": [3436, 4328, 5994, 7076, 7383, 3687]}, {"k": "Application rework", "ctl": 1, "m": [585, 945, 675, 900, 855, 1035]}], "acts": ["Have a storm plan ready", "Cut bought internet leads in favor of renewal cross-sell", "Review fit before binding with P4"]}, "landscaping": {"company": "Greenline Grounds (fictional) \u00b7 Dallas \u00b7 5 crews of 3", "label": "Landscaping", "file": "landscaping-sample-data.xlsx", "rows": 8089, "gross": [98916, 114211, 106816, 106615, 77793, 74942], "leaks": [{"k": "Discounts and credits", "ctl": 1, "m": [1276, 1408, 1181, 1290, 906, 678]}, {"k": "Materials and subcontract", "ctl": 0, "m": [8283, 11489, 8953, 11342, 6370, 5965]}, {"k": "Crew labor on the job", "ctl": 0, "m": [41847, 46057, 43885, 44212, 32453, 27958]}, {"k": "Jobs running long", "ctl": 1, "m": [2302, 2412, 2386, 2327, 1633, 1545]}, {"k": "Drive time", "ctl": 1, "m": [12761, 15823, 14261, 13313, 10537, 8891]}, {"k": "Idle crew pay", "ctl": 1, "m": [7195, 5325, 5722, 7281, 9981, 16882]}, {"k": "Redo visits", "ctl": 1, "m": [818, 456, 697, 454, 472, 263]}], "acts": ["Build a rain-day plan", "Re-route Crew D and check their finish quality", "Reprice the weekly mow, residential"]}, "hvac": {"company": "Comfort Air Services (fictional) \u00b7 Dallas \u00b7 6 technicians", "label": "HVAC", "file": "hvac-sample-data.xlsx", "rows": 7333, "gross": [189368, 299574, 310901, 243605, 120392, 92470], "leaks": [{"k": "Discounts", "ctl": 1, "m": [5648, 8472, 7827, 6544, 4233, 3010]}, {"k": "Parts and equipment", "ctl": 0, "m": [59449, 107053, 124104, 96024, 41561, 25851]}, {"k": "Quoted labor", "ctl": 0, "m": [24751, 33847, 32138, 27231, 17329, 14737]}, {"k": "Labor over quote", "ctl": 1, "m": [2767, 15140, 16315, 8328, 1076, 985]}, {"k": "Drive time", "ctl": 0, "m": [9154, 11451, 9891, 8688, 6283, 6082]}, {"k": "Idle paid time", "ctl": 1, "m": [8208, -3062, -5088, 3101, 18666, 17190]}, {"k": "Overtime premium", "ctl": 1, "m": [1151, 6485, 5957, 2385, 92, 37]}, {"k": "Callback rework", "ctl": 1, "m": [774, 2960, 3228, 3889, 915, 591]}], "acts": ["Smooth the seasons", "Coach T04 on first-time fixes", "Move budget from Google Ads to Google Local Services"]}, "builder": {"company": "Prairie Ridge Homes (fictional) \u00b7 Dallas\u2013Fort Worth \u00b7 17 homes \u00b7 5 subcontractors", "label": "Home Builder", "file": "home-builder-sample-data.xlsx", "rows": 1548, "gross": [671990, 1303715, 1543811, 1603323, 1318984, 1166031], "leaks": [{"k": "Subcontractor bids", "ctl": 0, "m": [257064, 488786, 537501, 582465, 449954, 408687]}, {"k": "Materials and upgrades", "ctl": 0, "m": [230108, 443952, 539068, 551271, 467797, 401039]}, {"k": "Site and loan costs", "ctl": 0, "m": [27694, 38243, 38835, 41571, 35846, 32566]}, {"k": "Sales costs and incentives", "ctl": 1, "m": [17429, 33227, 30468, 31494, 19795, 15659]}, {"k": "Delay interest and standby", "ctl": 1, "m": [37119, 24534, 28213, 37380, 70088, 9504]}, {"k": "Inspection rework", "ctl": 1, "m": [0, 0, 663, 4810, 448, 1408]}, {"k": "Unbilled change orders", "ctl": 1, "m": [5672, 0, 17459, 0, 0, 12170]}, {"k": "Material waste", "ctl": 1, "m": [8197, 16785, 18055, 21462, 14923, 14824]}], "acts": ["Price weather into the schedule", "Fix Sub D's inspection failures (plumbing)", "Bill every change order before work starts"]}};
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const money=v=>Math.abs(v)>=1e6?'$'+(v/1e6).toFixed(2)+'M':'$'+Math.round(v).toLocaleString('en-US');
+const ORDER=['restaurant','automotive','insurance','landscaping','hvac','builder'];
+const SITE='';
+const km=v=>Math.abs(v)>=1e6?'$'+(v/1e6).toFixed(2)+'M':Math.abs(v)>=1e3?'$'+(v/1e3).toFixed(1)+'k':'$'+Math.round(v);
+const MONTHS=['June','July','August','September','October','November'];
+const OPTS=[['inside','Work inside your environment','Raw records stay in your approved systems. We log in with limited, time-boxed access.','Most control'],
+ ['extract','A de-identified extract','You share only the agreed fields, with names, card and account details removed first.','Most common'],
+ ['local','You run it locally','We hand you the analysis package; you run it and share only approved outputs.','Nothing leaves'],
+ ['summary','Summaries only','Advice is based on approved totals and interviews. No record-level data at all.','Lightest touch']];
+const OPTNOTE={inside:'Analysis runs inside your approved systems under limited, time-boxed access. No raw records leave your environment.',extract:'Only the agreed fields are shared as a de-identified extract. Names, card and bank details are removed before anything is sent.',local:'You run the analysis package on your own machine and share only approved results.',summary:'Work is based on approved summary totals and interviews. No record-level data is shared.'};
+let S={k:'restaurant',ans:{},sim:null,stage:null,opt:'extract',step:0,ev:0,reader:'owner',ch:null};
+try{const sv=JSON.parse(localStorage.getItem('sbs-lab')||'{}');if(sv.k&&IND[sv.k])Object.assign(S,sv)}catch(_){}
+const save=()=>{try{localStorage.setItem('sbs-lab',JSON.stringify({k:S.k,ans:S.ans,sim:S.sim,opt:S.opt,reader:S.reader}))}catch(_){}};
+const I=()=>IND[S.k],D=()=>MON[S.k];
+const ansFor=()=>S.ans[S.k]||(S.ans[S.k]={});
+const simFor=()=>{const sv=(S.sim||(S.sim={}));if(!sv[S.k]||sv[S.k].length!==I().sim.length)sv[S.k]=I().sim.map(x=>x[2]);return sv[S.k]};
+
+/* ---- scoring ---- */
+function score(){const a=ansFor(),n=Object.keys(a).length;const tot=Object.values(a).reduce((s,v)=>s+v,0);return {n,pts:tot,score:n?Math.round(tot/(n*2)*100):null,done:n===5}}
+function rating(s){return s==null?['Not tested yet','var(--mute)']:s>=80?['Strong controls','#0b8a5a']:s>=50?['Moderate risk','#e3a32f']:['High risk','#c8452e']}
+function weakest(){const a=ansFor(),q=I().qs;let best=null;q.forEach((x,i)=>{if(a[i]!=null&&a[i]<2&&(best==null||a[i]<a[best]))best=i});return best}
+function riskStages(){const a=ansFor(),r=new Set();I().qs.forEach((x,i)=>{if(a[i]!=null&&a[i]<2)r.add(x[1])});return r}
+function simTotals(){const v=simFor(),parts=I().f(v).map(([k,x])=>[k,Math.max(0,x)]),m=parts.reduce((s,p)=>s+p[1],0);return {parts,month:m,year:m*12}}
+function firstTest(){const w=weakest(),ind=I();if(w==null)return null;const st=ind.trace[ind.qs[w][1]];return {q:ind.qs[w][0],stage:st,text:`Pull 25 recent ${ind.unit} and check the ${st[0].toLowerCase()} stage: ${st[2].toLowerCase()} on file for each, and any ${st[4].toLowerCase()}.`}}
+
+/* ---- render industry cards ---- */
+function buildInds(){$('inds').innerHTML=ORDER.map(k=>{const x=IND[k];return `<button role="radio" data-k="${k}" aria-checked="${k===S.k}"><b>${esc(x.name)}</b><span>${esc(x.blurb)}</span><small>${esc(x.offer)}</small></button>`}).join('')}
+$('inds').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.k=b.dataset.k;S.stage=null;save();renderAll();setStep(0);document.getElementById('lab').scrollIntoView({behavior:'smooth'})});
+
+/* ---- steps ---- */
+function setStep(n){S.step=n;document.querySelectorAll('#stepper button').forEach(b=>{const on=+b.dataset.s===n;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1});document.querySelectorAll('.panel').forEach(p=>p.hidden=+p.dataset.p!==n);if(n===1)renderTrace();if(n===3)renderBrief()}
+$('stepper').addEventListener('click',e=>{const b=e.target.closest('button');if(b)setStep(+b.dataset.s)});
+$('stepper').addEventListener('keydown',e=>{if(!/Arrow(Left|Right)/.test(e.key))return;const n=(S.step+(e.key==='ArrowRight'?1:3))%4;setStep(n);document.querySelector(`#stepper button[data-s="${n}"]`).focus()});
+document.addEventListener('click',e=>{const g=e.target.closest('[data-go]');if(!g)return;setStep(+g.dataset.go);$('stepper').scrollIntoView({behavior:'smooth',block:'start'})});
+
+/* ---- diagnostic ---- */
+function renderQs(){const a=ansFor();$('qs').innerHTML=I().qs.map((q,i)=>`<li><p>${esc(q[0])}</p><div class="seg" role="group" aria-label="Question ${i+1}">${[[2,'Yes, every week'],[1,'Partly'],[0,'No']].map(([v,l])=>`<button type="button" data-q="${i}" data-v="${v}" aria-pressed="${a[i]===v}">${l}</button>`).join('')}</div></li>`).join('')}
+$('qs').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;ansFor()[+b.dataset.q]=+b.dataset.v;S.stage=null;save();renderQs();renderScore();renderPreview();const nx=$('qs').querySelector(`li:nth-child(${+b.dataset.q+2}) button`);});
+function renderScore(){const s=score(),[t,c]=rating(s.score),a=ansFor(),ind=I();
+ $('scNum').textContent=s.score==null?0:s.score;$('scArc').setAttribute('stroke-dasharray',`${(s.score||0)/100*414.7} 500`);$('scArc').setAttribute('stroke',s.score==null?'var(--blue)':c);
+ $('scRate').textContent=s.score==null?'Answer the questions to see your score':t+(s.done?'':` (${s.n} of 5 answered)`);$('scRate').style.color=s.score==null?'':c;
+ const grp=ind.cg;
+ $('ctlList').innerHTML=ind.controls.map((cn,i)=>{const ids=grp[i],got=ids.filter(j=>a[j]!=null);const v=got.length?got.reduce((x,j)=>x+a[j],0)/(got.length*2):null;const l=v==null?'–':v>=.8?'In place':v>=.5?'Partly':'Gap';return `<li><span>${esc(cn)}</span><em style="color:${v==null?'var(--mute)':v>=.8?'#0b8a5a':v>=.5?'#b07800':'#c8452e'}">${l}</em></li>`}).join('');
+ const r=riskStages();$('scNote').textContent=s.score==null?'':r.size?`${r.size} stage${r.size>1?'s':''} of the money trail flagged for checking. See step 2.`:'No stages flagged. Keep the evidence on file to prove it.'}
+
+/* ---- trace ---- */
+function renderTrace(){const ind=I(),r=riskStages();if(S.stage==null){const w=weakest();S.stage=w!=null?ind.qs[w][1]:0}
+ $('trace').innerHTML=ind.trace.map((t,i)=>`<li><button type="button" data-i="${i}" class="${r.has(i)?'risk':''}" aria-pressed="${i===S.stage}"><i>${i+1}</i>${esc(t[0])}<small>${r.has(i)?'Check this':esc(t[3])}</small></button></li>`).join('');
+ const t=ind.trace[S.stage];$('tdetail').innerHTML=`<h4>${S.stage+1}. ${esc(t[0])}${r.has(S.stage)?' <span class="flagtxt">check this</span>':''}</h4><div><span>What can go wrong</span><b>${esc(t[1])}</b></div><div><span>Evidence expected</span><b>${esc(t[2])}</b></div><div><span>Management owner</span><b>${esc(t[3])}</b></div><div><span>Example exception</span><b>${esc(t[4])}</b></div>`}
+$('trace').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.stage=+b.dataset.i;renderTrace()});
+
+/* ---- simulator ---- */
+function renderSimInputs(){const v=simFor();$('sim').innerHTML=I().sim.map((x,i)=>{const u=x[1];return `<label>${esc(x[0])}<span class="in">${u==='$'?'<span>$</span>':''}<input inputmode="decimal" type="number" min="0" step="${x[3]}" data-i="${i}" value="${v[i]}" aria-label="${esc(x[0])}">${u!=='$'&&u!=='#'?`<span>${esc(u)}</span>`:''}</span></label>`}).join('');$('simFormula').textContent=I().formula}
+$('sim').addEventListener('input',e=>{const i=+e.target.dataset.i;if(isNaN(i))return;simFor()[i]=Math.max(0,parseFloat(e.target.value)||0);save();renderSim();renderPreview()});
+$('simReset').addEventListener('click',()=>{S.sim[S.k]=I().sim.map(x=>x[2]);save();renderSimInputs();renderSim();renderPreview()});
+let animV=0,animRaf=0;
+function animTo(el,to){cancelAnimationFrame(animRaf);const from=animV,t0=performance.now(),dur=matchMedia('(prefers-reduced-motion: reduce)').matches?0:600;const step=t=>{const k=dur?Math.min(1,(t-t0)/dur):1,e=1-Math.pow(1-k,3);animV=from+(to-from)*e;el.textContent=money(animV);if(k<1)animRaf=requestAnimationFrame(step)};animRaf=requestAnimationFrame(step)}
+function renderSim(){const t=simTotals(),mx=Math.max(...t.parts.map(p=>p[1]),1);animTo($('simTotal'),t.year);$('simMonth').textContent=`About ${money(t.month)} a month`;const rv=I().rev(simFor());$('simPct').textContent=rv>0?`About ${(t.month/rv*100).toFixed(1)}% of revenue`:'';
+ $('simBars').innerHTML=t.parts.slice().sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<div><span>${esc(k)}</span><b>${money(v*12)}</b><i><b style="width:${v/mx*100}%"></b></i></div>`).join('')}
+
+/* ---- preview ---- */
+function renderPreview(){const s=score(),[t,c]=rating(s.score),ind=I(),w=weakest(),ft=firstTest();
+ $('heroQ').textContent=ind.hero;$('pvInd').textContent=ind.name;$('pvScore').textContent=s.score==null?'–':s.score;$('pvRate').textContent=t;$('pvArc').setAttribute('stroke-dasharray',`${(s.score||0)/100*314.2} 400`);
+ $('pvArea').textContent=w==null?(s.n?'No gaps flagged':'Answer the diagnostic'):ind.trace[ind.qs[w][1]][0]+': '+ind.trace[ind.qs[w][1]][1].toLowerCase();
+ $('pvExp').textContent=money(simTotals().year);$('pvTest').textContent=ft?ft.stage[0]+' evidence check':s.n?'Keep evidence on file':'Integrity review'}
+
+/* ---- brief ---- */
+const READER={owner:['Owner / Principal','What this means for profit, and the one decision to make this month.'],ops:['Operations Manager','Where the process breaks, who owns each step, and what to check this week.'],fin:['Finance / Accounting','Which figures may be overstated, and the reconciliation that would confirm it.'],loc:['Location Manager','What to watch on shift, and which records to keep so the numbers can be trusted.']};
+function briefData(){const ind=I(),s=score(),[rt]=rating(s.score),w=weakest(),ft=firstTest(),t=simTotals(),top=t.parts.slice().sort((a,b)=>b[1]-a[1])[0],opt=OPTS.find(o=>o[0]===S.opt);
+ const area=w==null?null:ind.trace[ind.qs[w][1]];
+ const steps=[ft?ft.text:`Pull 25 recent ${ind.unit} and confirm the evidence for each stage of the money trail is on file.`,`Name an owner for ${area?area[0].toLowerCase():'each flagged stage'} (suggested: ${area?area[3]:'the operations lead'}) and review exceptions weekly for four weeks.`,`Measure the largest leak, ${top[0].toLowerCase()}, from real records instead of estimates, and set a target.`];
+ const lens={owner:`At your estimates, roughly ${money(t.year)} a year may be slipping through controls that aren't fully in place. The biggest single line is ${top[0].toLowerCase()} (${money(top[1]*12)}).`,ops:`${area?`The weakest step is ${area[0].toLowerCase()}: ${area[1].toLowerCase()}, which typically shows up as "${area[4].toLowerCase()}".`:'No step was flagged, so the priority is proving each control with evidence.'} The owner should hold the evidence: ${area?area[2].toLowerCase():'records for every stage'}.`,fin:`Reported margin may be overstated by up to ${money(t.year)} a year until ${area?area[2].toLowerCase():'stage-by-stage evidence'} is reconciled to the ledger. ${top[0]} is the line to reconcile first.`,loc:`Day to day, watch ${area?area[0].toLowerCase():'each stage'} and keep ${area?area[2].toLowerCase():'the supporting records'} for every ${ind.unit.replace(/s$/,'')}. Small, repeated gaps are what add up to ${money(t.month)} a month.`}[S.reader];
+ return {ind,s,rt,area,ft,t,top,opt,steps,lens}}
+function briefHTML(){const b=briefData(),d=new Date().toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric'});
+ return `<div class="bt"><span><b>Simple Business Strategies LLC</b> · Margin Integrity Lab</span><span>Prepared ${d} · for ${esc(READER[S.reader][0])}</span></div>
+ <h4>${esc(b.ind.offer)}: preliminary brief</h4><p class="muted" style="margin:0">${esc(READER[S.reader][1])}</p>
+ <div class="bgrid"><div><span>Control score</span><b>${b.s.score==null?'Not tested':b.s.score+' / 100 · '+esc(b.rt)}</b></div><div><span>Top risk area</span><b>${b.area?esc(b.area[0]+': '+b.area[1]):'None flagged'}</b></div><div><span>Suggested owner</span><b>${b.area?esc(b.area[3]):'Operations lead'}</b></div><div><span>Illustrative yearly exposure</span><b>${money(b.t.year)}</b></div><div><span>Largest line</span><b>${esc(b.top[0])}</b></div><div><span>Data method</span><b>${esc(b.opt[1])}</b></div></div>
+ <h5>What it means</h5><p style="margin:0">${esc(b.lens)}</p>
+ <h5>Recommended next steps</h5><ol>${b.steps.map(x=>`<li>${esc(x)}</li>`).join('')}</ol>
+ <h5>How your data would be handled</h5><p style="margin:0">${esc(OPTNOTE[S.opt])}</p>
+ <p class="fine">Preliminary and illustrative: based on self-assessment answers and estimates entered in the lab, not on records. Findings from a review are evidence-based observations, not guaranteed outcomes. Simple Business Strategies LLC · Dallas, Texas · (214) 897-0339 · simplebusinessstra@gmail.com</p>`}
+function renderBrief(){$('brief').innerHTML=briefHTML();$('reader').value=S.reader}
+$('reader').addEventListener('change',e=>{S.reader=e.target.value;save();renderBrief()});
+$('printBrief').addEventListener('click',()=>{let pa=$('printArea');if(!pa){pa=document.createElement('div');pa.id='printArea';document.body.appendChild(pa)}pa.innerHTML=`<article class="brief">${briefHTML()}</article>`;document.body.classList.add('pb');window.print();setTimeout(()=>document.body.classList.remove('pb'),500)});
+$('dlBrief').addEventListener('click',()=>{const css=[...document.querySelectorAll('style')].map(s=>s.textContent).join('\n');const html=`<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Margin Integrity brief</title><style>${css}body{padding:24px;max-width:900px;margin:0 auto}</style></head><body><article class="brief">${briefHTML()}</article></body></html>`;const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([html],{type:'text/html'}));a.download=`margin-integrity-brief-${S.k}.html`;document.body.appendChild(a);a.click();a.remove()});
+$('discuss').addEventListener('click',()=>{const b=briefData();const m=$('f-msg');if(m&&!m.value)m.value=`I ran the Margin Integrity Lab (${b.ind.name}). Score: ${b.s.score==null?'not tested':b.s.score+'/100'}. Top risk area: ${b.area?b.area[0]:'none flagged'}. Illustrative exposure: ${money(b.t.year)} a year. I'd like to talk about checking this with real records.`;const o=$('f-opt');if(o)o.value=OPTS.find(x=>x[0]===S.opt)[1]});
+
+/* ---- drill-down ---- */
+function fillMonths(){const o=MONTHS.map((m,i)=>`<option value="${i}">${m} 2026</option>`).join('');$('mFrom').innerHTML=o;$('mTo').innerHTML=o;$('mFrom').value=0;$('mTo').value=5}
+['mFrom','mTo'].forEach(id=>$(id).addEventListener('change',()=>{let a=+$('mFrom').value,b=+$('mTo').value;if(a>b){if(id==='mFrom')$('mTo').value=a;else $('mFrom').value=b}renderDrill()}));
+function renderDrill(){const d=D(),ind=I(),a=+$('mFrom').value,b=+$('mTo').value,rg=x=>x.slice(a,b+1).reduce((s,v)=>s+v,0);
+ const ctl=d.leaks.filter(l=>l.ctl),g=rg(d.gross),cl=ctl.map(l=>[l.k,rg(l.m)]).sort((x,y)=>y[1]-x[1]),ctot=cl.reduce((s,x)=>s+x[1],0),kept=g-d.leaks.reduce((s,l)=>s+rg(l.m),0);
+ $('drillSub').textContent=`${d.company}. Six months of fictional records, the same business as the sample dashboard. Pick months to compare.`;
+ $('dashLink').href=SITE+'sample-dashboard.html#'+ind.key;
+ const span=a===b?MONTHS[a]:`${MONTHS[a]} to ${MONTHS[b]}`;
+ $('dk').innerHTML=[[ind.key==='builder'?'Work completed':ind.key==='insurance'?'Commission and fees':'Gross revenue',money(g),span],['Kept as margin',money(kept),(kept/g*100).toFixed(1)+'% of revenue'],['Controllable leakage',money(ctot),(ctot/g*100).toFixed(1)+'% of revenue',1],['Biggest controllable leak',cl[0][0],money(cl[0][1]),2]].map(k=>`<div class="${k[3]===1?'warn':k[3]===2?'txt':''}"><span>${esc(k[0])}</span><b>${esc(k[1])}</b><small>${esc(k[2])}</small></div>`).join('');
+ const mx=cl[0][1]||1;$('lbars').innerHTML=cl.map(([k,v])=>`<div><span>${esc(k)}</span><b>${money(v)}</b><i><b style="width:${v/mx*100}%"></b></i></div>`).join('');
+ const ms=[];for(let i=a;i<=b;i++)ms.push(i);
+ $('mtab').innerHTML=`<thead><tr><th>Controllable leak</th>${ms.map(i=>`<th>${MONTHS[i].slice(0,3)}</th>`).join('')}<th>Total</th></tr></thead><tbody>${cl.map(([k])=>{const l=ctl.find(x=>x.k===k),mxm=Math.max(...ms.map(i=>l.m[i]));return `<tr><td>${esc(k)}</td>${ms.map(i=>`<td class="${l.m[i]===mxm&&ms.length>1?'hi':''}">${km(l.m[i])}</td>`).join('')}<td><b>${km(ms.reduce((s,i)=>s+l.m[i],0))}</b></td></tr>`}).join('')}<tr class="tot"><td>Total</td>${ms.map(i=>`<td>${km(ctl.reduce((s,l)=>s+l.m[i],0))}</td>`).join('')}<td>${km(ctot)}</td></tr></tbody>`}
+
+/* ---- evidence room ---- */
+const EVD=[['Exception register','Exposure, evidence, owner, due date and status for every exception.','M4 3h12l4 4v14H4z M8 9h8 M8 13h8 M8 17h5'],['Transaction reconciliation','Follow one sample record through its operating cycle.','M4 7h13l-3-3 M20 17H7l3 3'],['Corrective action tracker','Move exceptions from discovery to verified closure.','M4 4h4v16H4z M10 4h4v10h-4z M16 4h4v6h-4z'],['Weekly recovery agenda','Thirty minutes that keep management on the open exceptions.','M4 5h16v15H4z M4 9h16 M8 3v4 M16 3v4'],['Field dictionary','The evidence behind every number on the dashboard.','M5 4h11a3 3 0 0 1 3 3v13H8a3 3 0 0 1-3-3z M5 17a3 3 0 0 1 3-3h11'],['Data-control plan','Access, processing, retention and closure, agreed up front.','M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z M9 12l2 2 4-4']];
+function exceptions(){const d=D(),ind=I(),ctl=d.leaks.filter(l=>l.ctl).map(l=>[l.k,l.m.reduce((s,v)=>s+v,0)]).sort((a,b)=>b[1]-a[1]);
+ const st=ind.trace,pick=k=>{const w=k.toLowerCase();const hit=st.find(t=>w.includes(t[0].toLowerCase())||t[1].toLowerCase().split(' ').some(x=>x.length>4&&w.includes(x)));return hit||st[st.length-1]};
+ const due=['Dec 14','Dec 21','Dec 21','Jan 4','Jan 11','Jan 18','Jan 25'],stat=['o','p','o','p','v','o','v'];
+ return ctl.map(([k,v],i)=>{const t=pick(k);return {id:'EX-'+String(i+1).padStart(3,'0'),k,v,ev:t[2],own:t[3],stage:t[0],due:due[i%7],st:stat[i%7]}})}
+const STL={o:'Open',p:'In progress',v:'Verified closed'};
+function renderEvGrid(){$('evgrid').innerHTML=EVD.map((e,i)=>`<button type="button" data-i="${i}" aria-pressed="${i===S.ev}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="${e[2]}"/></svg><div><b>${esc(e[0])}</b><span>${esc(e[1])}</span></div></button>`).join('')}
+$('evgrid').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.ev=+b.dataset.i;renderEvGrid();renderEvDoc()});
+function renderEvDoc(){const ind=I(),d=D(),X=exceptions(),i=S.ev;let h=`<h3>${esc(EVD[i][0])}</h3><p class="muted" style="margin:0">${esc(d.company)} · June to November 2026 · fictional sample</p>`;
+ if(i===0)h+=`<div class="tw"><table><thead><tr><th>ID</th><th>Exception</th><th>Six-month exposure</th><th>Evidence</th><th>Owner</th><th>Due</th><th>Status</th></tr></thead><tbody>${X.map(x=>`<tr><td>${x.id}</td><td>${esc(x.k)}</td><td>${money(x.v)}</td><td>${esc(x.ev)}</td><td>${esc(x.own)}</td><td>${x.due}</td><td><span class="pill ${x.st}">${STL[x.st]}</span></td></tr>`).join('')}</tbody></table></div>`;
+ if(i===1){const r=riskStages();h+=`<div class="tw"><table><thead><tr><th>Stage</th><th>Evidence checked</th><th>Result</th><th>Owner</th></tr></thead><tbody>${ind.trace.map((t,j)=>{const bad=r.has(j)||(!r.size&&j===ind.ev);return `<tr><td>${j+1}. ${esc(t[0])}</td><td>${esc(t[2])}</td><td>${bad?`<span class="pill o">Exception: ${esc(t[4].toLowerCase())}</span>`:'<span class="pill v">Agrees</span>'}</td><td>${esc(t[3])}</td></tr>`}).join('')}</tbody></table></div><p class="muted small" style="margin:8px 0 0">One sample ${esc(ind.unit.replace(/s$/,''))} followed end to end. Stages flagged in your diagnostic show as exceptions.</p>`}
+ if(i===2){const col=s=>X.filter(x=>x.st===s).map(x=>`<p><b>${esc(x.k)}</b><small>${x.id} · ${esc(x.own)} · ${money(x.v)}</small></p>`).join('')||'<p><small>Nothing here yet</small></p>';h+=`<div class="kan"><div><h4>Open</h4>${col('o')}</div><div><h4>In progress</h4>${col('p')}</div><div><h4>Verified closed</h4>${col('v')}</div></div>`}
+ if(i===3){const op=X.filter(x=>x.st!=='v');h+=`<div class="tw"><table><thead><tr><th>Minutes</th><th>Item</th><th>Lead</th></tr></thead><tbody><tr><td>5</td><td>Last week's numbers: revenue, kept margin, controllable leakage</td><td>Owner</td></tr>${op.slice(0,3).map(x=>`<tr><td>7</td><td>${x.id} ${esc(x.k)}: evidence gathered, next action, ${STL[x.st].toLowerCase()}</td><td>${esc(x.own)}</td></tr>`).join('')}<tr><td>4</td><td>Close or re-date anything past due; agree owners for new exceptions</td><td>All</td></tr></tbody></table></div>`}
+ if(i===4)h+=`<div class="tw"><table><thead><tr><th>Number on the dashboard</th><th>Evidence behind it</th><th>Who keeps it</th></tr></thead><tbody>${ind.trace.map(t=>`<tr><td>${esc(t[0])}: ${esc(t[4].toLowerCase())}</td><td>${esc(t[2])}</td><td>${esc(t[3])}</td></tr>`).join('')}</tbody></table></div>`;
+ if(i===5){const o=OPTS.find(x=>x[0]===S.opt);h+=`<div class="tw"><table><tbody><tr><th>Working method</th><td><b>${esc(o[1])}</b>: ${esc(OPTNOTE[S.opt])}</td></tr><tr><th>Fields needed</th><td>${esc([...new Set(ind.trace.map(t=>t[2]))].slice(0,6).join('; '))}</td></tr><tr><th>Not needed</th><td>Customer names, card numbers, bank details, passwords, health information</td></tr><tr><th>Access</th><td>Named people only, for the agreed period, removed at close</td></tr><tr><th>Retention and closure</th><td>Working files returned or deleted at project close, confirmed in writing</td></tr></tbody></table></div><p class="muted small" style="margin:8px 0 0">Change the method in section 5 and this plan updates.</p>`}
+ $('evdoc').innerHTML=h}
+$('dlReg').addEventListener('click',()=>{const X=exceptions(),q=s=>`"${String(s).replace(/"/g,'""')}"`;const csv=['ID,Exception,Six-month exposure,Evidence,Owner,Due,Status',...X.map(x=>[x.id,x.k,Math.round(x.v),x.ev,x.own,x.due+' 2026',STL[x.st]].map(q).join(','))].join('\r\n');const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv'}));a.download=`exception-register-${S.k}-sample.csv`;document.body.appendChild(a);a.click();a.remove()});
+
+/* ---- data-control options ---- */
+function renderOpts(){$('opts').innerHTML=OPTS.map(o=>`<button role="radio" data-o="${o[0]}" aria-checked="${o[0]===S.opt}"><small>${esc(o[3])}</small><b>${esc(o[1])}</b><span>${esc(o[2])}</span></button>`).join('')}
+$('opts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;S.opt=b.dataset.o;save();renderOpts();if(S.ev===5)renderEvDoc();renderBrief()});
+
+/* ---- challenge ---- */
+function renderCh(){const c=I().ch;$('chScen').textContent=c[0];$('chRes').innerHTML='';$('chOpts').innerHTML=c[1].map((t,i)=>`<button type="button" data-i="${i}">${esc(t)}</button>`).join('')}
+$('chOpts').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;const c=I().ch,i=+b.dataset.i,ok=i===c[2];$('chOpts').querySelectorAll('button').forEach(x=>{x.classList.remove('right','wrong');if(+x.dataset.i===c[2]&&ok)x.classList.add('right')});b.classList.add(ok?'right':'wrong');
+ $('chRes').innerHTML=ok?`<p><b>Right call.</b> ${esc(c[3])}</p><p><a href="#evidence" id="chEv">Open the related evidence →</a></p>`:`<p><b>Not quite.</b> That acts before the evidence is in, so it may fix the wrong thing or miss the real leak. Try another answer.</p>`;
+ if(window.sbsSound)window.sbsSound(ok?'success':'click')});
+document.addEventListener('click',e=>{if(e.target.id==='chEv'){S.ev=1;renderEvGrid();renderEvDoc()}});
+
+function renderAll(){buildInds();renderQs();renderScore();renderSimInputs();renderSim();renderPreview();renderTrace();renderBrief();renderDrill();renderEvGrid();renderEvDoc();renderOpts();renderCh();
+ $('dlWb').href=SITE+D().file;$('dlWb').textContent=`Download the ${I().short.toLowerCase()} sample workbook (.xlsx)`;$('labTitle').textContent=I().offer+' · four short steps. Your answers stay in this page.'}
+const fromHash=()=>{const h=location.hash.slice(1);if(IND[h]){S.k=h;S.stage=null;save();return true}return false};
+fillMonths();const hk=fromHash();renderAll();setStep(0);if(hk)setTimeout(()=>document.getElementById('industries').scrollIntoView(),50);
+addEventListener('hashchange',()=>{if(fromHash()){renderAll();setStep(0);document.getElementById('lab').scrollIntoView({behavior:'smooth'})}});
+
+/* form */
+/* Paste your Web3Forms access key here (free at web3forms.com) */
+const ACCESS_KEY="9b414d77-8df7-4e3a-822b-28b200aed854";
+const form=$('f'),err=$('f-err'),done=$('done'),out=$('out'),mail=$('mail'),thanks=$('thanks'),send=$('f-send');
+const v=id=>$(id).value.trim();
+form.addEventListener('submit',async e=>{
+ e.preventDefault();
+ const n=v('f-name'),em=v('f-email'),m=v('f-msg');
+ if(!n||!em||!m){err.textContent='Please add your name, email and a short description.';return}
+ if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){err.textContent='That email address doesn’t look right.';return}
+ err.textContent='';
+ const body=`Name: ${n}\nBusiness: ${v('f-co')||'—'}\nEmail: ${em}\nPhone: ${v('f-tel')||'—'}\nPreferred option: ${v('f-opt')}\n\n${m}`;
+ out.textContent=body;
+ mail.href='mailto:simplebusinessstra@gmail.com?subject='+encodeURIComponent('Margin Integrity Lab: call request from '+n)+'&body='+encodeURIComponent(body);
+ if($('f-bot').checked)return;
+ done.classList.remove('show');thanks.classList.remove('show');
+ send.disabled=true;send.textContent='Sending…';
+ try{
+  if(ACCESS_KEY.startsWith('PASTE'))throw new Error('no key');
+  const r=await fetch('https://api.web3forms.com/submit',{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},
+   body:JSON.stringify({access_key:ACCESS_KEY,subject:'Margin Integrity Lab: call request from '+n,from_name:'Margin Integrity Lab',name:n,email:em,business:v('f-co'),phone:v('f-tel'),preferred_option:v('f-opt'),message:m})});
+  const j=await r.json();
+  if(!j.success)throw new Error(j.message||'failed');
+  form.reset();thanks.classList.add('show');window.sbsSound&&window.sbsSound('success');thanks.scrollIntoView({block:'nearest'});
+ }catch(_){done.classList.add('show');done.scrollIntoView({block:'nearest'})}
+ finally{send.disabled=false;send.textContent='Send message'}
+});
+$('copy').addEventListener('click',async e=>{
+ try{await navigator.clipboard.writeText(out.textContent);e.target.textContent='Copied'}catch(_){e.target.textContent='Select the text above to copy'}
+});
+$('yr')&&($('yr').textContent=new Date().getFullYear());
+</script>
+<button type="button" id="sndBtn" aria-pressed="true" aria-label="Sound effects on" title="Sound effects on" style="position:fixed;right:16px;bottom:16px;z-index:50;width:48px;height:48px;border-radius:50%;border:1.5px solid rgba(35,71,214,.35);background:#fff;color:#2347d6;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(16,21,43,.15)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path class="w1" d="M16 9a4 4 0 0 1 0 6"/><path class="w2" d="M18.5 6.5a7.5 7.5 0 0 1 0 11"/><path class="x" d="M16 9l5 6M21 9l-5 6" style="display:none"/></svg></button>
+<script>
+{
+/* Soft interface sounds, synthesized in the browser (no audio files). Played only on clicks; the speaker button turns them off and the choice is remembered. */
+let on=true;try{on=localStorage.getItem('sbs-sound')!=='off'}catch(_){}
+const btn=document.getElementById('sndBtn');
+const paint=()=>{btn.setAttribute('aria-pressed',on);btn.setAttribute('aria-label',on?'Sound effects on':'Sound effects off');btn.title=btn.getAttribute('aria-label');
+ btn.querySelector('.w1').style.display=btn.querySelector('.w2').style.display=on?'':'none';btn.querySelector('.x').style.display=on?'none':''};
+paint();
+let ctx=null;const ac=()=>{if(!ctx){const C=window.AudioContext||window.webkitAudioContext;if(!C)return null;ctx=new C()}if(ctx.state==='suspended')ctx.resume();return ctx};
+const VOL=.18;
+function tone(f1,f2,dur,type,vol,delay){const a=ac();if(!a)return;const t=a.currentTime+(delay||0),o=a.createOscillator(),g=a.createGain();o.type=type||'sine';o.frequency.setValueAtTime(f1,t);o.frequency.exponentialRampToValueAtTime(f2,t+dur);
+ g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(vol*VOL,t+.005);g.gain.exponentialRampToValueAtTime(.0001,t+dur);o.connect(g).connect(a.destination);o.start(t);o.stop(t+dur+.02)}
+function whoosh(dur){const a=ac();if(!a)return;const t=a.currentTime,n=Math.floor(a.sampleRate*dur),b=a.createBuffer(1,n,a.sampleRate),d=b.getChannelData(0);for(let i=0;i<n;i++)d[i]=Math.random()*2-1;
+ const s=a.createBufferSource();s.buffer=b;const f=a.createBiquadFilter();f.type='bandpass';f.Q.value=1.2;f.frequency.setValueAtTime(300,t);f.frequency.exponentialRampToValueAtTime(2600,t+dur*.6);f.frequency.exponentialRampToValueAtTime(900,t+dur);
+ const g=a.createGain();g.gain.setValueAtTime(0,t);g.gain.linearRampToValueAtTime(.55*VOL,t+dur*.35);g.gain.exponentialRampToValueAtTime(.0001,t+dur);s.connect(f).connect(g).connect(a.destination);s.start(t);s.stop(t+dur)}
+const S={
+ click:()=>tone(1100,620,.05,'sine',.9),
+ whoosh:()=>whoosh(.38),
+ chime:()=>{tone(880,880,.35,'sine',.7);tone(1320,1320,.45,'sine',.55,.09)},
+ success:()=>{tone(660,660,.22,'sine',.6);tone(880,880,.22,'sine',.6,.1);tone(1320,1320,.5,'sine',.5,.2)}};
+window.sbsSound=k=>{if(on&&S[k])try{S[k]()}catch(_){}};
+btn.addEventListener('click',()=>{on=!on;try{localStorage.setItem('sbs-sound',on?'on':'off')}catch(_){}paint();if(on)S.click()});
+document.addEventListener('click',e=>{if(!on)return;const el=e.target.closest('a,button,summary,select,input[type=checkbox]');if(!el||el===btn)return;
+ const href=el.getAttribute&&el.getAttribute('href')||'';
+ if(el.matches('.ind,.chip'))return window.sbsSound('whoosh');
+ if(href.includes('calendar.app.google')||el.hasAttribute('download'))return window.sbsSound('chime');
+ if(href.startsWith('#')||/sample-dashboard|index\.html/.test(href))return window.sbsSound('whoosh');
+ if(el.type==='submit')return;
+ window.sbsSound('click')},true);
+}
+</script>
+
+</body>
+</html>
